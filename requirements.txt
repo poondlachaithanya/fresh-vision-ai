@@ -1,0 +1,10 @@
+# FreshVision AI - Python 3.11 (Windows) compatible dependencies
+tensorflow>=2.17.0,<2.19.0
+streamlit>=1.38.0,<1.45.0
+opencv-python-headless>=4.10.0,<4.12.0
+numpy>=1.26.0,<2.0.0
+pandas>=2.2.0,<2.3.0
+matplotlib>=3.8.0,<3.10.0
+pillow>=10.3.0,<12.0.0
+scikit-learn>=1.4.0,<1.7.0
+reportlab>=4.2.0,<4.4.0

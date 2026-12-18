@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Streamlit & IDE
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large datasets, trained models, and generated reports
+dataset/
+models/*.keras
+models/*.h5
+reports/*.pdf
+reports/*.csv
